@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pricing Cards</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="head">
+    <h1>Simple, transparent pricing</h1>
+    <p>Pick the plan that fits. Upgrade or cancel anytime.</p>
+    <div class="toggle" id="toggle">
+      <span class="slider" id="slider"></span>
+      <button class="on" data-cycle="monthly">Monthly</button>
+      <button data-cycle="yearly">Yearly <span class="save">Save 20%</span></button>
+    </div>
+  </header>
+
+  <section class="grid" id="grid">
+    <article class="plan" style="--d:.1s">
+      <div class="icon">🌱</div>
+      <h3 class="name">Starter</h3>
+      <p class="desc">For side projects and personal use.</p>
+      <div class="price">$<span class="amt" data-m="0" data-y="0">0</span><small>/mo</small></div>
+      <ul>
+        <li style="--ld:.2s">5 projects</li>
+        <li style="--ld:.3s">Basic analytics</li>
+        <li style="--ld:.4s" class="off">Priority support</li>
+        <li style="--ld:.5s" class="off">Custom domain</li>
+      </ul>
+      <button class="btn ghost">Get started</button>
+    </article>
+
+    <article class="plan featured" style="--d:.2s">
+      <span class="badge">POPULAR</span>
+      <div class="icon">🚀</div>
+      <h3 class="name">Pro</h3>
+      <p class="desc">For freelancers and growing teams.</p>
+      <div class="price">$<span class="amt" data-m="19" data-y="15">19</span><small>/mo</small></div>
+      <ul>
+        <li style="--ld:.3s">Unlimited projects</li>
+        <li style="--ld:.4s">Advanced analytics</li>
+        <li style="--ld:.5s">Priority support</li>
+        <li style="--ld:.6s" class="off">Custom domain</li>
+      </ul>
+      <button class="btn">Choose Pro</button>
+    </article>
+
+    <article class="plan" style="--d:.3s">
+      <div class="icon">🏢</div>
+      <h3 class="name">Business</h3>
+      <p class="desc">For companies that need control and scale.</p>
+      <div class="price">$<span class="amt" data-m="49" data-y="39">49</span><small>/mo</small></div>
+      <ul>
+        <li style="--ld:.4s">Everything in Pro</li>
+        <li style="--ld:.5s">Custom domain</li>
+        <li style="--ld:.6s">SSO & roles</li>
+        <li style="--ld:.7s">Dedicated manager</li>
+      </ul>
+      <button class="btn ghost">Contact sales</button>
+    </article>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
